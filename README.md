@@ -164,3 +164,6 @@ MIT License — See [LICENSE](LICENSE) for details.
 ## Contributing
 
 Pull requests are welcome! Please open an issue first to discuss what you would like to change.
+
+# Author
+Made with chaya ☕ by [nijint](https://github.com/nijint)
