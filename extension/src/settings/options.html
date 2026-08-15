@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>OTP AutoCatch Settings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>OTP AutoCatch Settings</h1>
+    
+    <div class="card">
+      <h2>General</h2>
+      <label class="toggle">
+        <input type="checkbox" id="autoFillToggle">
+        <span>Enable Auto-fill Prompts</span>
+      </label>
+      <p class="help-text">When enabled, the extension will show a prompt to autofill OTPs on recognized input fields.</p>
+    </div>
+
+    <div class="card">
+      <h2>Audit Log</h2>
+      <p class="help-text">A local record of when emails were scanned and OTPs were extracted.</p>
+      <div class="table-container">
+        <table id="auditTable">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Action</th>
+              <th>Details</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <button id="clearLogsBtn" class="btn secondary">Clear Logs</button>
+    </div>
+  </div>
+  <script type="module" src="index.js"></script>
+</body>
+</html>

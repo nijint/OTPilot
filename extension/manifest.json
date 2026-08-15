@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "OTP AutoCatch",
+  "version": "1.0.0",
+  "description": "Automatically catches OTPs from your email and autofills them securely.",
+  "permissions": [
+    "identity",
+    "storage",
+    "notifications",
+    "activeTab",
+    "scripting",
+    "alarms"
+  ],
+  "host_permissions": [
+    "*://*.google.com/*",
+    "*://*.googleapis.com/*",
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background/index.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content/index.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup/index.html",
+    "default_title": "OTP AutoCatch"
+  },
+  "options_ui": {
+    "page": "settings/options.html",
+    "open_in_tab": true
+  },
+  "oauth2": {
+    "client_id": "YOUR_GOOGLE_OAUTH_CLIENT_ID.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.readonly"
+    ]
+  }
+}
