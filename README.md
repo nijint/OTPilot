@@ -1,4 +1,4 @@
-# OTP AutoCatch
+# OTPilot
 
 A privacy-first, Manifest V3 Chrome/Brave/Edge browser extension that automatically detects OTP (One-Time Password) codes from your Gmail inbox and securely surfaces them — without you ever switching tabs.
 
